@@ -16,7 +16,7 @@ The battery has a voltage of approximately 14.8V.
 
 It was selected to provide sufficient voltage and capacity for the five-motor propulsion system while keeping the aircraft's overall weight within the design target.
 
-The battery is connected to the Matek F405-VTOL using an XT90 connection soldered to the microcontroller.
+The battery is connected to the Matek F405-VTOL using an XT90 connection the battery leads are soldered to the flight controller's battery pads. One ESC is soldered to the board's power pads, and the other four are spliced onto the battery leads..
 
 ---
 
