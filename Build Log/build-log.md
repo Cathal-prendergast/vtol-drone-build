@@ -100,7 +100,7 @@ I will continue to design each wing segment to connect up to eachother and allow
 # 2026-07-01 to 2026-07-14
 ## What I did
 I had to wait to start 3D printing the fuselage because my Sovol SV06 Ace's power supply unit malfunctioned. As a result, I had to wait until the 14th of july before i could start printing again.
-In this time I finished designing the ailerons on the wings and have a surface area of []. I also soldered the GPS and Compass module(HGLRC M100) and the Reciever(Radiomaster RP4TD) to the Flight Controller.
+In this time I finished designing the ailerons on the wings. I also soldered the GPS and Compass module(HGLRC M100) and the Reciever(Radiomaster RP4TD) to the Flight Controller.
 
 ## Decisions
 I decided to solder the GPS and Compass module and the Reciever directly to the Flight Controller rather than using the pins that accompany the FC. 
