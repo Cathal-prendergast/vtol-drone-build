@@ -24,7 +24,7 @@ First hover attempt (11 Oct 2026) failed: the aircraft was unstable on take-off,
 **Flight Tests:**
 
 - 29 Oct 2026 – Hover attempt 2 (Successful) – [![Hover attempt 2 Video](https://img.youtube.com/vi/KN1wUZc8THk/0.jpg)](https://youtu.be/KN1wUZc8THk), [build log entry](Build%20Log/build-log.md)
-- 11 Oct 2026 - Hover attempt 1 (Failed) - [Video](Hover-Attempt-1)
+- 11 Oct 2026 - Hover attempt 1 (Failed) - [Video]https://youtu.be/Yp2SQ7yFBkw
 
 **Documentation:**
 
