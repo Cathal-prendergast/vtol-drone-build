@@ -46,7 +46,7 @@ Carbon fibre spars are used to increase wing stiffness while keeping structural 
 
 The Matek F405-VTOL flight controller was chosen because it is designed specifically for fixed-wing VTOL aircraft.
 
-Its integrated power distribution board simplifies wiring and reduces the number of separate components required.
+Its integrated power distribution board was meant to simplify the wiring. In the end four of the five ESCs were spliced onto the battery leads instead, because the solder joints on the board kept failing. This is explained in [Wiring](Wiring.md).
 
 ---
 
