@@ -67,4 +67,4 @@ ArduPilot will be configured to manage:
 
 The flight controller acts as the central connection point between the aircraft's electrical and control systems.
 
-The final wiring is documented in [Wiring.md](../main/Wiring.md).
+The final wiring is documented in [Wiring.md](../Documents/Wiring.md).
