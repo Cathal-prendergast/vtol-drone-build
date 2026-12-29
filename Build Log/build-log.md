@@ -102,6 +102,10 @@ I will continue to design each wing segment to connect up to eachother and allow
 I had to wait to start 3D printing the fuselage because my Sovol SV06 Ace's power supply unit malfunctioned. As a result, I had to wait until the 14th of july before i could start printing again.
 In this time I finished designing the ailerons on the wings. I also soldered the GPS and Compass module(HGLRC M100) and the Reciever(Radiomaster RP4TD) to the Flight Controller.
 
+![Flight controller wired to the GPS and receiver](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/flight-controller.jpg)
+
+*The GPS and receiver soldered to the flight controller.*
+
 ## Decisions
 I decided to solder the GPS and Compass module and the Reciever directly to the Flight Controller rather than using the pins that accompany the FC. 
 I did this mainly due to reliability: a soldered joint is less likely to work loose from vibration and disconnect mid-flight.
@@ -168,6 +172,14 @@ I filed the 16mm holes but not the 12mm hole because it was big enough already f
 I mounted the pusher and the four VTOL motors onto the boom arms and designed a clip attachment that firmly holds the motors onto the boom arms.
 I soldered the battery connection wires onto the flight controllers integrated power distribution board, after much failure. I also soldered the front right motor's ESC onto the FC.
 
+![The fuselage with the wing spar through it](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/fuselage-and-spar.jpg)
+
+*The fuselage with the carbon fibre wing spar through it.*
+
+![My garage workbench](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/garage.jpg)
+
+*My garage, with a garden table as the workbench.*
+
 ## Next
 Print the last two segments of the wing, the ailerons, and the horizontal stabilisers.
 Solder the rest of the ESCs  onto the flight controllers integrated power distribution board.
@@ -179,6 +191,10 @@ Start to configure the aircrafts paramaters and electronics on ardupilot.
 ## What I did
 Printed the last wing segments, the ailerons and the horizontal stabilisers, and fitted the aileron servos.
 Soldered the remaining ESCs and configured ArduPlane in QuadPlane mode.
+
+![The aircraft from behind](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/assembled-from-behind.jpg)
+
+*From behind, with the pusher motor at the back.*
 
 ## Problems
 Solder kept failing to bond to the flight controller's power pads.
