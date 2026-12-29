@@ -170,7 +170,10 @@ I returned the Sovol SV06 ACE back to Sovol because it was faulty beyond use and
 I continued printing the parts of the fuselage and wings and is of a much better print quality than the previous printer's, which will improve the structural strength.
 I filed the 16mm holes but not the 12mm hole because it was big enough already for the tube to pass through.
 I mounted the pusher and the four VTOL motors onto the boom arms and designed a clip attachment that firmly holds the motors onto the boom arms.
-![The four VTOL motor mounts](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/motor-mounts.jpg)
+
+![The four VTOL motor mounts](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/Mount.jpeg)
+
+*The four VTOL motor mounts. The motors bolt to the discs and the channels fit onto the carbon fibre boom arms.*
 
 *The four VTOL motor mounts. The motors bolt to the discs and the channels fit onto the carbon fibre boom arms.*
 I soldered the battery connection wires onto the flight controllers integrated power distribution board, after much failure. I also soldered the front right motor's ESC onto the FC.
