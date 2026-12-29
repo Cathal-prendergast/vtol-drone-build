@@ -84,6 +84,4 @@ The RadioMaster Pocket communicates with the ELRS receiver, which sends commands
 
 Power is supplied by a 4S 5000 mAh LiPo battery connected directly to the Matek F405-VTOL power distribution board.
 
-The Matek F405-VTOL's power distribution board distributes power to each of the five ESCs while supplying a regulated power of 5V to the flight controller and electronics.
-
-This design removes the need for an external power distribution board.
+Four of the five ESCs are spliced onto the battery leads and one is powered from the board. The board also supplies a regulated 5V to the flight controller and electronics.
