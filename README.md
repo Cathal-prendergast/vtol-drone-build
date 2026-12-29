@@ -5,6 +5,12 @@ A VTOL quadplane I designed in Onshape, 3D-printed in PLA, wired and configured 
 
 *Hover attempt 2, 29 October 2026, with the wings off.*
 
+| Designed in Onshape | Printed and assembled |
+|---|---|
+| ![The airframe in Onshape](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/onshape-model.jpg) | ![The assembled aircraft](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/assembled-aircraft.jpg) |
+
+*The carbon fibre tubes and some of the tail aren't shown in the model, and the tail isn't fitted in the photo.*
+
 **Start here:**
 
 - [Build log](Build%20Log/build-log.md): the whole build in order, including the crash and the repair
