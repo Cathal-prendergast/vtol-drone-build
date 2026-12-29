@@ -34,9 +34,9 @@ These make it well suited to a VTOL aircraft transitioning between hover and for
 
 ## Material Selection
 
-The airframe is manufactured primarily from PETG.
+The airframe is printed in PLA.
 
-PETG was chosen because it provides greater impact resistance than PLA which is more brittle while remaining suitable for 3D printing.
+I planned to use PETG for its impact resistance, but it had poor layer adhesion on my printer. PLA printed cleanly and is stiffer, and using one material avoids mismatched properties at the joints.
 
 Carbon fibre spars are used to increase wing stiffness while keeping structural weight low.
 
