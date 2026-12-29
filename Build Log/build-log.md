@@ -181,10 +181,16 @@ Printed the last wing segments, the ailerons and the horizontal stabilisers, and
 Soldered the remaining ESCs and configured ArduPlane in QuadPlane mode.
 
 ## Problems
-Solder kept failing to bond to the flight controller's power pads. 
+Solder kept failing to bond to the flight controller's power pads.
+There were three causes: the copper pads had oxidised, the lead-free solder I was using needs more heat than leaded, and my iron tip had oxidised so the heat wasn't getting into the joint. The rework damaged the pads.
 
 ## Decisions
-Moved four of the five ESCs (three VTOL and the pusher) off the flight controller's pads and spliced them onto the battery leads instead.
+Stopped resoldering the pads. Spliced three of the five ESCs onto the battery leads instead.
+
+![Three ESC leads spliced onto the battery lead](../Media/2026-08-17-esc-splices.jpg)
+
+*17 August: three ESC leads spliced onto the battery lead, before I insulated the joints.*
+
 Set battery monitoring to voltage only, since current sensing isn't needed for hover or transition.
 Printed the airframe in PLA instead of PETG. PETG had poor layer adhesion on my printer, PLA printed cleanly and is stiffer, and using one material avoids mismatched properties at the joints.
 
@@ -195,13 +201,17 @@ First hover test.
 
 # 2026-10-11 – Hover attempt 1
 
-*Hover Video can be found in the Media file*
+[Video](https://youtu.be/Yp2SQ7yFBkw)
 
 ## What happened
 First hover attempt, with the wings on. Over about a minute I throttled up four times. Each time the aircraft tipped up onto the same side instead of lifting off evenly. On the last attempt the motors surged, it rolled over and crashed.
 
 ## Damage
 The fuselage snapped into 3 parts, some wires were torn off, and one VTOL motor clamp broke.
+
+![The aircraft after the first hover attempt](../Media/2026-10-11-crash.jpg)
+
+*After the crash.*
 
 ## Problems
 There was no SD card in the flight controller, so no flight log was recorded. The only record is the video.
@@ -214,8 +224,8 @@ Repair the airframe, fit an SD card, and run a motor test with the props off bef
 
 # 2026-10-12 to 2026-10-27
 ## What I did
-Printed clamps to fit around the broken sections of the fuselage. I fitted it over the break and melted holes through the clamp and the fuselage with the soldering iron, so the melted PLA bonds the three parts together.
-Rewired the wires that came off in the crash, reprinted the broken VTOL motor clamp, and resoldered the remaining ESC wires onto the battery leads.
+Printed clamps to fit around the broken sections of the fuselage. I fitted them over the breaks and melted holes through the clamp and the fuselage with the soldering iron, so the melted PLA bonds the three parts together.
+Rewired the wires that came off in the crash, reprinted the broken VTOL motor clamp, and moved a fourth ESC onto the battery leads. Four of the five ESCs (three VTOL and the pusher) are now on the battery leads and one VTOL ESC is still on the flight controller.
 
 ## Decisions
 Took the wings off for the next hover attempt.
@@ -230,11 +240,27 @@ Fit an SD card, run a motor test with the props off, and make the second hover a
 [Video](https://youtu.be/KN1wUZc8THk)
 
 ## What I did
-Fitted an SD card and ran a motor test with the props off. Motor 2 was spinning the wrong way, so I reversed it. I also found and re soldered a bad joint that came loose in the first crash.
+Fitted an SD card and ran a motor test with the props off.
+- The back left motor wouldn't spin. The positive wire on its ESC had a bad joint, so I resoldered it.
+- One motor was spinning the wrong way, so I swapped two of its three wires to reverse it.
+- The props were on the wrong motors, so I swapped them.
+
+## Problems
+With the wings off, in QSTABILIZE, it wouldn't lift off. It wobbled left and right several times a second, and more throttle made it worse.
+The roll and pitch gains were still at their defaults, and I think they were too high for this frame, so the flight controller was over-correcting. I lowered them:
+
+| Parameter | Before | After |
+|---|---|---|
+| Q_A_RAT_RLL_P and Q_A_RAT_PIT_P | 0.25 | 0.17 |
+| Q_A_RAT_RLL_I and Q_A_RAT_PIT_I | 0.25 | 0.17 |
+| Q_A_RAT_RLL_D and Q_A_RAT_PIT_D | 0.0036 | 0.0018 |
+
+After that it only wobbled in roll, just before lift-off.
 
 ## What happened
-Second hover attempt, with the wings off, in QSTABILIZE. It lifted off evenly and held a level hover for about 6 seconds.
+It then got into the air and held a level hover for about 6 seconds.
+In the air I found the pitch stick was reversed: pushing it forward moved the aircraft back.
 At the end I cut the throttle too early and it dropped to the ground. That was my input, not the aircraft. The video ends before the drop.
 
 ## Next
-Repair the damage, refit the wings and hover with them on.
+Repair the damage, refit the wings and hover with them on. The gains will need tuning again with the wings on.
