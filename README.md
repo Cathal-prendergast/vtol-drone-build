@@ -1,4 +1,9 @@
 # vtol-drone-build
+A VTOL quadplane I designed in Onshape, 3D-printed in PLA, wired and configured myself. It has a 1.2 m wingspan, weighs an estimated 3.3 kg and runs ArduPlane on a Matek F405-VTOL.
+
+![Hover attempt 2, 29 October 2026, wings off](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/2026-10-29-hover.gif)
+
+*Hover attempt 2, 29 October 2026, with the wings off.*
 
 **My Project Goals:**
 
@@ -8,7 +13,8 @@
 - Achieve autonomous waypoint flight.
 
 **Current Status:** Phase 4 – First Flight Test
-Hover achieved on the second attempt (29 Oct 2026), with the wings off. Refit the wings and hover with them on. Details in the [build log](Build%20Log/build-log.md).
+
+Hovered for about 6 seconds on the second attempt (29 Oct 2026), with the wings off. The build is paused while I sit the Leaving Cert, and I will go back to it in summer 2027. Next is refitting the wings and hovering with them on. Details in the [build log](Build%20Log/build-log.md).
 
 First hover attempt (11 Oct 2026) failed: the aircraft was unstable on take-off, the motors surged and it flipped, breaking part of the airframe. There was no SD card in the flight controller, so no log was recorded. Details in the [build log](Build%20Log/build-log.md).
 
@@ -24,7 +30,7 @@ First hover attempt (11 Oct 2026) failed: the aircraft was unstable on take-off,
 **Flight Tests:**
 
 - 29 Oct 2026 – Hover attempt 2 (Successful) – [![Hover attempt 2 Video](https://img.youtube.com/vi/KN1wUZc8THk/0.jpg)](https://youtu.be/KN1wUZc8THk), [build log entry](Build%20Log/build-log.md)
-- 11 Oct 2026 - Hover attempt 1 (Failed) - [Video]https://youtu.be/Yp2SQ7yFBkw
+- 11 Oct 2026 – Hover attempt 1 (Failed) – [![Hover attempt 1 video](https://img.youtube.com/vi/Yp2SQ7yFBkw/0.jpg)](https://youtu.be/Yp2SQ7yFBkw), [build log entry](Build%20Log/build-log.md)
 
 **Documentation:**
 
