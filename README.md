@@ -5,6 +5,15 @@ A VTOL quadplane I designed in Onshape, 3D-printed in PLA, wired and configured 
 
 *Hover attempt 2, 29 October 2026, with the wings off.*
 
+**Start here:**
+
+- [Build log](Build%20Log/build-log.md): the whole build in order, including the crash and the repair
+- [How I got it hovering](Build%20Log/build-log.md#2026-10-29--hover-attempt-2): the faults I found and the gains I changed
+- [Wiring](Documents/Wiring.md): why I moved four ESCs off the flight controller
+- [Design decisions](Documents/design-decisions.md): why I chose the wing size, material and electronics
+- [Wing sizing](Flight%20Theory/lift.md): the lift equation and stall speed
+- [Onshape CAD model](https://cad.onshape.com/documents/dc6c3d95712bc08a64883782/w/311f408924852cf70bd93cce/e/4d2703410e0329fb67e0ef8a?renderMode=0&uiState=69da57090b1882f0263f14a8)
+
 **My Project Goals:**
 
 - Design a custom VTOL fixed-wing airframe from scratch in Onshape.
