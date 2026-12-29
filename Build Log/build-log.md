@@ -250,6 +250,7 @@ Printed clamps to fit around the broken sections of the fuselage. I fitted them 
 ![The repaired fuselage](https://raw.githubusercontent.com/Cathal-prendergast/vtol-drone-build/main/Media/fuselage-repair.jpg)
 
 *The two printed clamps over the breaks. The round marks are where I melted the clamp and fuselage together.*
+
 Rewired the wires that came off in the crash, reprinted the broken VTOL motor clamp, and moved a fourth ESC onto the battery leads. Four of the five ESCs (three VTOL and the pusher) are now on the battery leads and one VTOL ESC is still on the flight controller.
 
 ## Decisions
