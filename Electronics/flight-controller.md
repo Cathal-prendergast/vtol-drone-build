@@ -43,9 +43,7 @@ During forward flight, the flight controller controls the aircraft's control sur
 
 The Matek F405-VTOL includes an integrated power distribution system.
 
-The 4S LiPo battery connects to the board, which distributes battery power to the five ESCs and provides power to the flight controller and other electronics.
-
-This removes the need for a separate external power distribution board.
+The 4S LiPo battery connects to the board, which powers the flight controller, the other electronics and one VTOL ESC. The other four ESCs are spliced onto the battery leads.
 
 ---
 
